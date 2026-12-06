@@ -1,4 +1,4 @@
-# VantagePoint: Locate, Then Orient
+# VantagePoint
 
 Official repository of the paper
 
