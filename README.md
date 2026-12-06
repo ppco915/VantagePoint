@@ -3,7 +3,9 @@
 Official repository of the paper
 
 **Locate, Then Orient: Factorized Supervision for Situated Pose Retrieval in 3D Scenes**
+
 Cheoloh Park, Jongmin Lee
+
 AAAI 2027
 
 ## Status
